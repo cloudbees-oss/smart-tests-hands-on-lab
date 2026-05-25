@@ -39,7 +39,8 @@ Make a small edit and create a new commit.
 
 ```bash
 vim <UPDATE YOUR APP or TEST CODE>
-git commit --all --message test
+git add <UPDATED FILE>
+git commit --message test
 ```
 
 **Verify:** You should see:
